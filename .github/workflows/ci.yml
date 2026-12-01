@@ -22,6 +22,7 @@ jobs:
           curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
           echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
       - run: pnpm install --frozen-lockfile
+      - run: moon update
       - run: moon test --target js
       - run: pnpm run build
       - run: pnpm exec playwright install --with-deps chromium
