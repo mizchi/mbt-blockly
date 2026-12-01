@@ -15,7 +15,7 @@ test "connect to input slot" {
   let parent = ws.create_block(catalog["let_binding"], 0.0, 0.0)
   let child = ws.create_block(catalog["number_lit"], 0.0, 0.0, value="42")
   ws.connect_to_input(parent, "value", child)
-  inspect(ws.blocks[parent].inputs[0].child_id, content="Some(\"block_2\")")
+  debug_inspect(ws.blocks[parent].inputs[0].child_id, content="Some(\"block_2\")")
 }
 
 test "connect next (statement chain)" {
@@ -24,7 +24,7 @@ test "connect next (statement chain)" {
   let a = ws.create_block(catalog["let_binding"], 0.0, 0.0)
   let b = ws.create_block(catalog["if_stmt"], 0.0, 0.0)
   ws.connect_next(a, b)
-  inspect(ws.blocks[a].next_id, content="Some(\"block_2\")")
+  debug_inspect(ws.blocks[a].next_id, content="Some(\"block_2\")")
 }
 
 test "detach from input slot" {
@@ -57,8 +57,8 @@ test "insert after splices chain" {
   ws.connect_next(a, b)
   // Insert c between a and b: a → c → b
   ws.insert_after(a, c)
-  inspect(ws.blocks[a].next_id, content="Some(\"block_3\")")
-  inspect(ws.blocks[c].next_id, content="Some(\"block_2\")")
+  debug_inspect(ws.blocks[a].next_id, content="Some(\"block_3\")")
+  debug_inspect(ws.blocks[c].next_id, content="Some(\"block_2\")")
 }
 
 test "top level blocks" {
@@ -92,7 +92,7 @@ test "disconnect slot returns old child" {
   let left = ws.create_block(catalog["number_lit"], 0.0, 0.0, value="1")
   ws.connect_to_input(parent, "left", left)
   let old = ws.disconnect_slot(parent, "left")
-  inspect(old, content="Some(\"block_2\")")
+  debug_inspect(old, content="Some(\"block_2\")")
   inspect(ws.blocks[parent].inputs[0].child_id is None, content="true")
 }
 
