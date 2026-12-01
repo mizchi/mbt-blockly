@@ -18,8 +18,8 @@ importers:
         specifier: ^6.0.0
         version: 6.4.1
       vite-plugin-moonbit:
-        specifier: ^0.1.5
-        version: 0.1.5(vite@6.4.1)
+        specifier: ^0.5.1
+        version: 0.5.1(vite@6.4.1)
 
 packages:
 
@@ -375,8 +375,8 @@ packages:
     resolution: {integrity: sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==}
     engines: {node: '>=12.0.0'}
 
-  vite-plugin-moonbit@0.1.5:
-    resolution: {integrity: sha512-6aWz4Hi3i+KmZv76oA5SjG5RL+uuQBq2dKKRwse/sBd/0pZzW6xz4V6/uswThTSZJQunB+T2DVQPtPurc5q4oA==}
+  vite-plugin-moonbit@0.5.1:
+    resolution: {integrity: sha512-Vhv1HpEyVJbgUXpqzYQ88QQuU+lqdlvKuyYWGBMTE4JGjd79dnHbKRyNFjSKj6HQx3d3SwyE/YFJP2ShH9ff2Q==}
     peerDependencies:
       vite: '>=5.0.0'
 
@@ -678,7 +678,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
 
-  vite-plugin-moonbit@0.1.5(vite@6.4.1):
+  vite-plugin-moonbit@0.5.1(vite@6.4.1):
     dependencies:
       vite: 6.4.1
 

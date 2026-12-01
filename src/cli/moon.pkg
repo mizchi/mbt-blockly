@@ -4,7 +4,6 @@ import {
   "mizchi/svg",
 }
 
-options(
-  "is-main": true,
-  "supported-targets": "js",
-)
+pkgtype(kind: "executable")
+
+supported_targets = "js"

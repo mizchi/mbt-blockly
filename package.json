@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "moon build --target js --debug src/app && vite build",
     "test": "playwright test",
     "test:e2e": "playwright test"
   },
@@ -13,6 +13,6 @@
     "@playwright/test": "^1.58.2",
     "playwright": "^1.58.2",
     "vite": "^6.0.0",
-    "vite-plugin-moonbit": "^0.1.5"
+    "vite-plugin-moonbit": "^0.5.1"
   }
 }

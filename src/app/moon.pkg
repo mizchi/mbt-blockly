@@ -1,10 +1,9 @@
 import {
   "mizchi/mbt-blockly/model",
   "mizchi/mbt-blockly/svg_gen",
-  "mizchi/js/browser/dom" @dom,
+  "mizchi/js_browser/dom" @dom,
 }
 
-options(
-  "is-main": true,
-  "supported-targets": "js",
-)
+pkgtype(kind: "executable")
+
+supported_targets = "js"
